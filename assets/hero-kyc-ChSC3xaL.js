@@ -1,0 +1,1 @@
+var e=`/assets/hero-kyc-6GAT6Lmj.svg`;export{e as t};

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Secure KYC Verified — locked-down verified KYC accounts">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#241800"/>
+      <stop offset="55%" stop-color="#bf9752"/>
+      <stop offset="100%" stop-color="#ffcc69"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F9EDD8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="220" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1050" cy="120" r="150" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="120" cy="700" r="180" fill="#FFFFFF" opacity="0.04"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#ffcc69"/>
+  <g transform="translate(880,300) scale(1.1)">
+  <circle cx="0" cy="0" r="58" fill="#ffcc69" stroke="#b58629" stroke-width="4"/>
+  <circle cx="0" cy="0" r="46" fill="#fce5bb" stroke="#b58629" stroke-width="2"/>
+  <text x="0" y="17" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#241800">S</text>
+  <circle cx="0" cy="0" r="58" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.5"/>
+</g>
+  <g transform="translate(1030,520) scale(0.7)">
+  <circle cx="0" cy="0" r="58" fill="#ffcc69" stroke="#b58629" stroke-width="4"/>
+  <circle cx="0" cy="0" r="46" fill="#fce5bb" stroke="#b58629" stroke-width="2"/>
+  <text x="0" y="17" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#241800">S</text>
+  <circle cx="0" cy="0" r="58" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.5"/>
+</g>
+  <g transform="translate(730,560) scale(0.55)">
+  <path d="M-58 10 Q0 -34 58 10" fill="none" stroke="#b58629" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="-52" cy="-14.0" rx="13" ry="6" fill="#67d2cc" transform="rotate(-38 -52 -14.0)"/><ellipse cx="-26" cy="-4.399999999999999" rx="13" ry="6" fill="#67d2cc" transform="rotate(-24 -26 -4.399999999999999)"/><ellipse cx="0" cy="-1.1999999999999993" rx="13" ry="6" fill="#67d2cc" transform="rotate(-10 0 -1.1999999999999993)"/><ellipse cx="26" cy="-4.399999999999999" rx="13" ry="6" fill="#67d2cc" transform="rotate(4 26 -4.399999999999999)"/><ellipse cx="52" cy="-14.0" rx="13" ry="6" fill="#67d2cc" transform="rotate(18 52 -14.0)"/>
+</g>
+  <g transform="translate(880,430) scale(0.9) scale(-1,1)">
+  <path d="M-58 10 Q0 -34 58 10" fill="none" stroke="#b58629" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="-52" cy="-14.0" rx="13" ry="6" fill="#67d2cc" transform="rotate(-38 -52 -14.0)"/><ellipse cx="-26" cy="-4.399999999999999" rx="13" ry="6" fill="#67d2cc" transform="rotate(-24 -26 -4.399999999999999)"/><ellipse cx="0" cy="-1.1999999999999993" rx="13" ry="6" fill="#67d2cc" transform="rotate(-10 0 -1.1999999999999993)"/><ellipse cx="26" cy="-4.399999999999999" rx="13" ry="6" fill="#67d2cc" transform="rotate(4 26 -4.399999999999999)"/><ellipse cx="52" cy="-14.0" rx="13" ry="6" fill="#67d2cc" transform="rotate(18 52 -14.0)"/>
+</g>
+  <g>
+    <rect x="90" y="210" width="560" height="380" rx="22" fill="url(#card)"/>
+    <rect x="90" y="210" width="560" height="380" rx="22" fill="none" stroke="#ffcc69" stroke-width="3"/>
+    <rect x="130" y="250" width="150" height="14" rx="7" fill="#ffcc69"/>
+    <rect x="130" y="280" width="90" height="10" rx="5" fill="#f9edd8"/>
+    <circle cx="560" cy="272" r="26" fill="#ffcc69"/>
+    <path d="M550 272 l7 7 l13 -14" fill="none" stroke="#241800" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="360" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#2d1f00">KYC accounts, secured</text>
+    <text x="130" y="416" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#2d1f00">and ready from day one.</text>
+    <text x="130" y="470" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#241800">38 exchanges · KYC passed · limits open</text>
+    <rect x="130" y="510" width="240" height="52" rx="26" fill="#241800"/>
+    <text x="250" y="544" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">Browse secure KYC</text>
+  </g>
+  <text x="90" y="680" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF" letter-spacing="4">SECURE KYC VERIFIED</text>
+  <text x="90" y="716" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#F9EDD8">securekycverified.shop</text>
+</svg>
